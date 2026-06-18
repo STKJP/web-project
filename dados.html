@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Estatísticas</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Requisito VI: Estilização interna específica para a tabela -->
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        /* Estilo do Cabeçalho (Nome do Jogo, Gênero, etc.) */
+        th {
+            background-color: #111;
+            color: #00ff66;
+            padding: 12px;
+            font-size: 1.1em;
+        }
+        /* Estilo padrão das células (Texto claro para as linhas ímpares/escuras) */
+        td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: center;
+            color: #e0e0e6; /* Texto claro para FIFA e Rocket League */
+        }
+        /* Estilo das linhas pares (Valorant e GTA V) */
+        tr:nth-child(even) {
+            background-color: #ffffff; /* Fundo branco */
+        }
+        /* O PULO DO GATO: Altera a cor do texto para PRETO apenas dentro das linhas pares */
+        tr:nth-child(even) td {
+            color: #000000; /* Texto preto apenas para Valorant e GTA V */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dados e Plataformas</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="conteudo.html">Jogos</a> | 
+            <a href="dados.html">Estatísticas</a> | 
+            <a href="cadastro.html">Faça Parte</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Informações Técnicas dos Jogos</h2>
+        <p>Confira abaixo o gênero principal e onde você pode jogar cada um dos títulos abordados:</p>
+        
+        <!-- Requisito IV: Tabela estruturada -->
+        <table>
+            <tr>
+                <th>Nome do Jogo</th>
+                <th>Gênero</th>
+                <th>Plataformas Disponíveis</th>
+                <th>Modelo de Preço</th>
+                <th>Espaço em Disco (GB)</th> </tr>
+            <tr>
+                <td>Valorant</td>
+                <td>FPS Tático</td>
+                <td>PC, PS5, Xbox Series X/S</td>
+                <td>Gratuito (Free-to-Play)</td>
+                <td>~45 GB</td> </tr>
+            <tr>
+                <td>EA FC / FIFA</td>
+                <td>Esporte</td>
+                <td>PC, PS4, PS5, Xbox, Switch</td>
+                <td>Pago</td>
+                <td>~60 GB</td> </tr>
+            <tr>
+                <td>GTA V</td>
+                <td>Ação / Mundo Aberto</td>
+                <td>PC, PS4, PS5, Xbox One, XSX</td>
+                <td>Pago</td>
+                <td>~110 GB</td> </tr>
+            <tr>
+                <td>Rocket League</td>
+                <td>Futebol de Carros</td>
+                <td>PC, PS4, PS5, Xbox, Switch</td>
+                <td>Gratuito (Free-to-Play)</td>
+                <td>~40 GB</td> </tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - GameZone Portal. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

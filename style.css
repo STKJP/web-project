@@ -1,0 +1,154 @@
+/* Requisito VI: Estilo global com temática escura "gamer" */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f0f12;
+    color: #e0e0e6;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #17171f;
+    border-bottom: 3px solid #00ff66; /* Linha verde neon */
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    color: #00ff66;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00ff66;
+}
+
+main {
+    background: #1c1c24;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+}
+
+h2, h3 {
+    color: #00ff66;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+img {
+    border: 2px solid #333;
+    border-radius: 6px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+
+/* Estilo básico para o formulário */
+input, select, button {
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #2a2a35;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #00ff66;
+    color: #0f0f12;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #00cc52;
+}
+
+/* --- Estilização Especial para o Formulário Gamer --- */
+
+/* Centraliza o formulário e cria o efeito de card */
+#meuFormulario {
+    background-color: #17171f;
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 20px rgba(0, 255, 102, 0.2);
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 40px auto; /* Centraliza na tela */
+}
+
+/* Deixa as etiquetas (labels) com cara de interface de jogo */
+label {
+    display: block;
+    color: #00ff66;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+/* Estiliza os campos de digitação (Inputs) */
+input, select {
+    width: 100%;
+    background-color: #0f0f12 !important;
+    border: 1px solid #333 !important;
+    color: #fff !important;
+    padding: 12px !important;
+    margin-bottom: 25px !important;
+    border-radius: 5px !important;
+    transition: all 0.3s ease;
+}
+
+/* Efeito de brilho quando o usuário clica no campo */
+input:focus, select:focus {
+    outline: none;
+    border-color: #00ff66 !important;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.5);
+}
+
+/* Botão Estilo "Press Start" */
+button {
+    width: 100%;
+    padding: 15px !important;
+    background-color: #00ff66 !important;
+    color: #000 !important;
+    font-size: 1.1em !important;
+    font-weight: 800 !important;
+    border-radius: 5px !important;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s !important;
+    border: none !important;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px #00ff66;
+}
